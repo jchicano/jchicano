@@ -7,7 +7,7 @@
 
 <br>
 
-<img align="right" alt="GIF" src="https://github-readme-stats.vercel.app/api?username=jchicano&show_icons=true&include_all_commits=true&theme=default" />
+<img align="right" alt="GIF" src="https://github-stats-extended.vercel.app/api?username=jchicano&show_icons=true&include_all_commits=true&theme=transparent" />
 
 ### Glad to see you here! <img src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/emoji.gif" width="27px">
 
@@ -20,7 +20,7 @@
 <details>
   <summary>Some statistics...</summary>
   <br/>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jchicano&layout=compact&theme=default" alt="jchicano's most used languages"/>
+<img align="left" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jchicano&layout=compact&theme=apprentice" alt="jchicano's most used languages"/>
 
 
 **Languages and Tools:**
@@ -39,7 +39,7 @@
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/arduino/arduino.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/jquery/jquery.png"></code>
 
-_NOTE: Top languages does not indicate my skill level or something like that, it's a github metric of which languages i have the most code on github, it's a new feature of [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)_
+_NOTE: Top languages does not indicate my skill level or something like that, it's a github metric of which languages i have the most code on github, it's a new feature of [github-stats-extended](https://github.com/anuraghazra/github-stats-extended)_
 
 </details>
 
