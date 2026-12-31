@@ -45,19 +45,21 @@ _NOTE: Top languages does not indicate my skill level or something like that, it
 
 <br>
 
-<p><b>Now Playing</b> on Spotify</p>
+<p align="center">
+  <a href="https://x.com/jesusdchicano" target="_blank" rel="noopener">
+    <img alt="Jesús Chicano on X" height="24" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/x.svg" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/jchicano" target="_blank" rel="noopener">
+    <img alt="Jesús Chicano on GitHub" height="24" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/github.svg" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://dev.to/jchicano" target="_blank" rel="noopener">
+    <img alt="Jesús Chicano on Dev.to" height="24" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/devto.svg" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/jchicano" target="_blank" rel="noopener">
+    <img alt="Jesús Chicano on LinkedIn" height="24" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/linkedin.svg" />
+  </a>
+</p>
 
-<a href="https://now-playing-jchicano.vercel.app/now-playing?open">
-    <img src="https://now-playing-jchicano.vercel.app/now-playing" width="256" height="64" alt="Now Playing">
-</a>
-
-<a href="https://twitter.com/jesusdchicano" target="_blank">
-  <img align="right" alt="Jesús Chicano | Twitter" width="21px" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/twitter.svg" />
-</a>
-<a href="https://dev.to/jchicano" target="_blank">
-  <img align="right" alt="Jesús Chicano | Dev.to" width="45px" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/devto.svg" />
-</a>
-<a href="https://linkedin.com/in/jchicano" target="_blank">
-  <img align="right" alt="Jesús Chicano | LinkedIn" width="18px" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/linkedin.svg" />
-</a>
-  
