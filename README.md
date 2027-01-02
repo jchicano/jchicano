@@ -1,4 +1,12 @@
 <h1 align="center">Hi there, I'm <a href="https://jchicano.github.io">Jesús Chicano!</a>&nbsp;<img src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/hi.gif" width="30px"></h1>
+
+<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack%20Developer%3BOpen%20Source%20Enthusiast%3BWeb%20%26%20Mobile%20App%20Developer%3BSide%20projects%20%26%20experiments%3BTurning%20ideas%20into%20code%3BCoffee-powered%20developer%3BAlways%20learning%20new%20things&font=Fira%20Code&center=true&width=460&height=45&color=1f6feb&vCenter=true&pause=1000&size=22" alt="Typing SVG: Full-Stack Developer, Open Source Enthusiast, Web &amp; Mobile App Developer, Side projects &amp; experiments, Turning ideas into code, Coffee-powered developer, Always learning new things" />
+  </a>
+</p>
+
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=jchicano" alt="jchicano" /> </p>
 
 <!--
@@ -45,17 +53,9 @@ _NOTE: Top languages does not indicate my skill level or something like that, it
 
 <br>
 
-<p align="center">
+<p align="right">
   <a href="https://x.com/jesusdchicano" target="_blank" rel="noopener">
     <img alt="Jesús Chicano on X" height="24" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/x.svg" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/jchicano" target="_blank" rel="noopener">
-    <img alt="Jesús Chicano on GitHub" height="24" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/github.svg" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://dev.to/jchicano" target="_blank" rel="noopener">
-    <img alt="Jesús Chicano on Dev.to" height="24" src="https://raw.githubusercontent.com/jchicano/jchicano/master/assets/devto.svg" />
   </a>
   &nbsp;&nbsp;
   <a href="https://linkedin.com/in/jchicano" target="_blank" rel="noopener">
